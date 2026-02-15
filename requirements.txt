@@ -1,0 +1,14 @@
+pandas==1.5.3
+PyYAML==6.0.3
+torch==2.8.0
+tqdm==4.67.1
+transformers==4.57.6
+numpy==1.26.4
+scikit-learn==1.6.1
+mlflow==1.30.1
+tokenizers==0.22.2
+datasets==4.5.0
+openpyxl==3.1.5
+accelerate==1.12.0
+matplotlib==3.10.8
+plotly==6.5.2

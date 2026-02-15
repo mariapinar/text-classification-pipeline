@@ -1,0 +1,24 @@
+# --------------------------------------------------
+# Project-specific ignores
+# --------------------------------------------------
+
+# Virtual environments
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+
+# Runtime outputs (generated automatically)
+artifacts/
+mlruns/
+
+# Local data (folder tracked, files ignored)
+data/*
+
+# Environment variables / secrets
+.env
+
+# Dataset files
+*.xlsx
+*.csv
