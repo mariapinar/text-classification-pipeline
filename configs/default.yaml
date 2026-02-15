@@ -11,13 +11,13 @@ project:
   output_dir: "artifacts"       # Root directory where all run artifacts are stored [REQUIRED]
 
 data:
-  source: "huggingface"   # "local" | "huggingface"
+  source: "huggingface"         # Source of data "local" | "huggingface" [REQUIRED]
   # Used if source == "huggingface"
-  hf_dataset_name: "uhhlt/GermEval2017"
-  hf_subset: null
-  hf_split: "train"
+  hf_dataset_name: "uhhlt/GermEval2017" # Hugging Face dataset identifier [REQUIRED]
+  hf_subset: null               # Optional subset name for Hugging Face datasets [OPTIONAL]
+  hf_split: "train"             # Dataset split to use: "train", "validation", or "test" [OPTIONAL]
   # Used if source == "local"
-  path: null     # Path to input dataset file (Excel .xlsx) [REQUIRED]
+  path: null                    # Path to input dataset file (Excel .xlsx)
   sheet_name: 0                 # Excel sheet name or index [OPTIONAL]
 
   text_col: "Text"              # Column containing input text [REQUIRED]
